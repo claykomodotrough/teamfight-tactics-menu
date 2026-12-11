@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>teamfight-tactics-menu</AssemblyName>
+  </PropertyGroup>
+</Project>
+# n5gq-27b2
